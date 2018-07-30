@@ -30,7 +30,11 @@ module.exports = function (config) {
 ```json
 {
   "devDependencies": {
-    "stryker-typescript": "*",\
+    "stryker": "*",
+    "stryker-api": "*",
+    "stryker-typescript": "*",
+    "stryker-karma-runner": "*",
+    "@angular/cli": ">6.1.0-rc.0"
   }
 }
 ```

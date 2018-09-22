@@ -1,1 +1,1 @@
-All documentation around the Stryker ecosystem in described in the [Stryker Handbook](https://github.com/stryker-mutator/stryker-handbook/blob/setup-handbook/README.md). You can use the navigation on the right to directly navigate to specific topics of Stryker.
+All documentation around the Stryker ecosystem in described in the [Stryker Handbook](https://github.com/stryker-mutator/stryker-handbook/blob/master/README.md#readme). You can use the navigation on the right to directly navigate to specific topics of Stryker.

@@ -1,8 +1,7 @@
-[Handbook](https://github.com/stryker-mutator/stryker-handbook/blob/setup-handbook/README.md)
+[Handbook](https://github.com/stryker-mutator/stryker-handbook#readme)
 
 **Stryker**
-* [Getting Started](https://github.com/stryker-mutator/stryker-handbook/blob/setup-handbook/stryker/getting-started.md)
-* [Guides](https://github.com/stryker-mutator/stryker-handbook/blob/setup-handbook/stryker/guides/)
-  * [Angular](https://github.com/stryker-mutator/stryker-handbook/blob/setup-handbook/stryker/guides/angular.md)
-  * [React](https://github.com/stryker-mutator/stryker-handbook/blob/setup-handbook/stryker/guides/react.md)
-* Technical Reference
+* [Guides](https://github.com/stryker-mutator/stryker-handbook/tree/master/stryker/guides)
+  * [Angular](https://github.com/stryker-mutator/stryker-handbook/blob/master/stryker/guides/angular.md#angular)
+  * [React](https://github.com/stryker-mutator/stryker-handbook/blob/master/stryker/guides/react.md#react)
+* [Technical Reference](https://github.com/stryker-mutator/stryker-handbook/tree/master/stryker/technical-reference#technical-reference)

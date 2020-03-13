@@ -18,4 +18,5 @@ As for the _how_, see the list of features we want to implement
 - [ ] [#1514](https://github.com/stryker-mutator/stryker/issues/1514) Investigate performance improvement: mutation switching
 - [ ] [#1893](https://github.com/stryker-mutator/stryker/issues/1893) Unify JavaScript & TypeScript mutators
 - [ ] [#2104](https://github.com/stryker-mutator/stryker/issues/2104) Coverage analysis based on mutants
+- [ ] [#1472](https://github.com/stryker-mutator/stryker/issues/1472) Exclude specific mutations
 - [ ] Improved Jest support

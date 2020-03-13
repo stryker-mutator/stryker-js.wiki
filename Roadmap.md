@@ -7,7 +7,7 @@ At a high-level, we're focusing on the following goals:
 👽 **Mutation testing** for every JS developer.  
 🕹 **Usability** and UX.  
 ⏩ Ensuring the **best performance** possible.  
-🔌 **Plugin** support
+🔌 **Plugin** support  
 👨‍🏭 Lowering **maintenance**
 
 As for the _how_, see the list of features we want to implement

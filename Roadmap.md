@@ -10,9 +10,9 @@ At a high-level, we're focusing on the following goals:
 🔌 **Plugin** support  
 👨‍🏭 Lowering **maintenance**
 
-As for the _how_, see the list of features we want to implement
-
 ## Features
+
+As for the _how_, see the list of features we want to implement
 
 - [x] [#2103](https://github.com/stryker-mutator/stryker/issues/2103) Improve validation on Stryker options
 - [x] [#1514](https://github.com/stryker-mutator/stryker/issues/1514) Investigate performance improvement: mutation switching

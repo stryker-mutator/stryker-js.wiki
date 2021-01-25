@@ -18,7 +18,7 @@ As for the _how_, see the list of features we want to implement
 - [x] [#1514](https://github.com/stryker-mutator/stryker/issues/1514) Investigate performance improvement: mutation switching
 - [x] [#1893](https://github.com/stryker-mutator/stryker/issues/1893) Unify JavaScript & TypeScript mutators
 - [x] [#2104](https://github.com/stryker-mutator/stryker/issues/2104) Coverage analysis based on mutants
-- [ ] [#1472](https://github.com/stryker-mutator/stryker/issues/1472) Exclude specific mutations
-- [ ] [#2316](https://github.com/stryker-mutator/stryker/issues/2316) Jest coverage analysis
-- [ ] [#2163](https://github.com/stryker-mutator/stryker/issues/2163) In place mutation
+- [x] [#1472](https://github.com/stryker-mutator/stryker/issues/1472) Exclude specific mutations
+- [x] [#2316](https://github.com/stryker-mutator/stryker/issues/2316) Jest coverage analysis
+- [x] [#2163](https://github.com/stryker-mutator/stryker/issues/2163) In place mutation
 - [ ] [#2413](https://github.com/stryker-mutator/stryker/issues/2413) Hot reload for Mocha 

@@ -14,13 +14,15 @@ At a high-level, we're focusing on the following goals:
 
 As for the _how_, see the list of features we want to implement
 
-- [x] [#2103](https://github.com/stryker-mutator/stryker/issues/2103) Improve validation on Stryker options
-- [x] [#1514](https://github.com/stryker-mutator/stryker/issues/1514) Investigate performance improvement: mutation switching
-- [x] [#1893](https://github.com/stryker-mutator/stryker/issues/1893) Unify JavaScript & TypeScript mutators
-- [x] [#2104](https://github.com/stryker-mutator/stryker/issues/2104) Coverage analysis based on mutants
-- [x] [#1472](https://github.com/stryker-mutator/stryker/issues/1472) Exclude specific mutations
-- [x] [#2316](https://github.com/stryker-mutator/stryker/issues/2316) Jest coverage analysis
-- [x] [#2163](https://github.com/stryker-mutator/stryker/issues/2163) In place mutation
-- [x] [#2413](https://github.com/stryker-mutator/stryker/issues/2413) Hot reload for Mocha 
-- [ ] [#3496](https://github.com/stryker-mutator/stryker/issues/3496) Implement mutant grouping in the `@stryker-mutator/typescript-checker`
+- [x] [#2103](https://github.com/stryker-mutator/stryker-js/issues/2103) Improve validation on Stryker options
+- [x] [#1514](https://github.com/stryker-mutator/stryker-js/issues/1514) Investigate performance improvement: mutation switching
+- [x] [#1893](https://github.com/stryker-mutator/stryker-js/issues/1893) Unify JavaScript & TypeScript mutators
+- [x] [#2104](https://github.com/stryker-mutator/stryker-js/issues/2104) Coverage analysis based on mutants
+- [x] [#1472](https://github.com/stryker-mutator/stryker-js/issues/1472) Exclude specific mutations
+- [x] [#2316](https://github.com/stryker-mutator/stryker-js/issues/2316) Jest coverage analysis
+- [x] [#2163](https://github.com/stryker-mutator/stryker-js/issues/2163) In place mutation
+- [x] [#2413](https://github.com/stryker-mutator/stryker-js/issues/2413) Hot reload for Mocha 
+- [ ] [#3496](https://github.com/stryker-mutator/stryker-js/issues/3496) Implement mutant grouping in the `@stryker-mutator/typescript-checker`
 - [ ] [#2753](https://github.com/stryker-mutator/stryker-js/issues/2753) Support `--incremental` mode
+- [ ] [#3465](https://github.com/stryker-mutator/stryker-js/issues/3465) Support `vitest`
+- [ ] [#325](https://github.com/stryker-mutator/stryker-js/issues/325) Support `node-tap`

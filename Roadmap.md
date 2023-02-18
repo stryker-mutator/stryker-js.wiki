@@ -22,7 +22,7 @@ As for the _how_, see the list of features we want to implement
 - [x] [#2316](https://github.com/stryker-mutator/stryker-js/issues/2316) Jest coverage analysis
 - [x] [#2163](https://github.com/stryker-mutator/stryker-js/issues/2163) In place mutation
 - [x] [#2413](https://github.com/stryker-mutator/stryker-js/issues/2413) Hot reload for Mocha 
-- [ ] [#3496](https://github.com/stryker-mutator/stryker-js/issues/3496) Implement mutant grouping in the `@stryker-mutator/typescript-checker`
-- [ ] [#2753](https://github.com/stryker-mutator/stryker-js/issues/2753) Support `--incremental` mode
+- [x] [#3496](https://github.com/stryker-mutator/stryker-js/issues/3496) Implement mutant grouping in the `@stryker-mutator/typescript-checker`
+- [x] [#2753](https://github.com/stryker-mutator/stryker-js/issues/2753) Support `--incremental` mode
 - [ ] [#3465](https://github.com/stryker-mutator/stryker-js/issues/3465) Support `vitest`
 - [ ] [#325](https://github.com/stryker-mutator/stryker-js/issues/325) Support `node-tap`

@@ -26,9 +26,9 @@ As for the _how_, see the list of features we want to implement
 - [x] [#2753](https://github.com/stryker-mutator/stryker-js/issues/2753) Support `--incremental` mode
 - [x] [#3465](https://github.com/stryker-mutator/stryker-js/issues/3465) Support `vitest`
 - [x] [#325](https://github.com/stryker-mutator/stryker-js/issues/325) Support `node-tap`
+- [x] [#3229](https://github.com/stryker-mutator/stryker-js/issues/3229) Ignore mutants based on heuristics
 - [ ] [#4092](https://github.com/stryker-mutator/stryker-js/issues/4092) Real-time reporting
 - [ ] [#2855](https://github.com/stryker-mutator/stryker-js/issues/2855) Support Svelte
-- [ ] [#3229](https://github.com/stryker-mutator/stryker-js/issues/3229) Ignore mutants based on heuristics
 - [ ] [#4463](https://github.com/stryker-mutator/stryker-js/issues/4463) Mutant filters 
 
 

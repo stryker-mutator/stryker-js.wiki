@@ -30,6 +30,8 @@ As for the _how_, see the list of features we want to implement
 - [ ] [#4092](https://github.com/stryker-mutator/stryker-js/issues/4092) Real-time reporting
 - [ ] [#2855](https://github.com/stryker-mutator/stryker-js/issues/2855) Support Svelte
 - [ ] [#4463](https://github.com/stryker-mutator/stryker-js/issues/4463) Mutant filters 
+- [ ] [#4489](https://github.com/stryker-mutator/stryker-js/issues/4489) Support for [Web Test Runner](https://modern-web.dev/docs/test-runner/overview/)
+
 
 
 
